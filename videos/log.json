@@ -73,5 +73,16 @@
    "order:The Great Schism splits the Church",
    "order:Marco Polo sets off for China"
   ]
+ },
+ {
+  "day": "2026-12-01",
+  "theme": "flags",
+  "keys": [
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/questions/en/d5fb8b8c-25ae-4ba5-9670-0b553b89d544.png",
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/questions/en/998f0d35-6a4b-4ca3-911a-95cbfdc2a56e.png",
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/questions/en/49005158-fcc6-461a-b2fc-1875373d8710.png",
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/questions/en/cf0dde95-d9ed-40c7-b169-6aa0b3e95dbd.png",
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/questions/en/cf04cf26-ec02-462e-bfc8-0c144c1df63b.png"
+  ]
  }
 ]
