@@ -84,5 +84,16 @@
    "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/questions/en/cf0dde95-d9ed-40c7-b169-6aa0b3e95dbd.png",
    "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/questions/en/cf04cf26-ec02-462e-bfc8-0c144c1df63b.png"
   ]
+ },
+ {
+  "day": "2026-12-03",
+  "theme": "v2-mix",
+  "keys": [
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/paintings/bedroom-in-arles.jpg",
+   "close:How many stairs are there to the top of the Eiffel Tower?",
+   "skeptic:Honeybees can recognise human faces.",
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/questions/en/f66d76cb-c1b6-4690-90f6-1e6c9d27258d.png",
+   "skeptic:Marie Antoinette said \"Let them eat cake\"."
+  ]
  }
 ]
