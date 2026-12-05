@@ -95,5 +95,16 @@
    "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/questions/en/f66d76cb-c1b6-4690-90f6-1e6c9d27258d.png",
    "skeptic:Marie Antoinette said \"Let them eat cake\"."
   ]
+ },
+ {
+  "day": "2026-12-05",
+  "theme": "v2-mix",
+  "keys": [
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/landmarks/times-square.jpg",
+   "close:How many bones are in an adult human hand, including the wrist?",
+   "skeptic:Cows have four stomachs.",
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/questions/en/71e79bcd-eef1-44f3-b330-05ca8b3ae59c.png",
+   "skeptic:Pineapples grow on trees."
+  ]
  }
 ]
