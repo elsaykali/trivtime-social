@@ -10,7 +10,10 @@
    "order:Harvard is founded",
    "order:Abraham Lincoln is assassinated",
    "order:Saint Petersburg is founded",
-   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/cities/hallstatt.jpg"
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/cities/hallstatt.jpg",
+   "answer:rwanda",
+   "text:howlongisthegreatwallofchinaincludingallitsbranchesinthousandsofkilometres",
+   "text:alberteinsteinwasofferedthepresidencyofisrael"
   ]
  },
  {
@@ -21,7 +24,26 @@
    "close:How long is a marathon, in metres?",
    "close:How many grams does a standard tennis ball weigh, roughly?",
    "close:How many white keys are on a standard piano?",
-   "close:How tall is the Great Pyramid of Giza today, in metres?"
+   "close:How tall is the Great Pyramid of Giza today, in metres?",
+   "text:howtallismountkilimanjaroinmetres",
+   "text:howlongisamarathoninmetres",
+   "text:howmanygramsdoesastandardtennisballweighroughly",
+   "text:howmanywhitekeysareonastandardpiano",
+   "text:howtallisthegreatpyramidofgizatodayinmetres"
+  ]
+ },
+ {
+  "day": "2026-11-26",
+  "theme": "pictures",
+  "keys": [
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/people/ariana-grande.jpg",
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/animals/armadillo.jpg",
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/animals/mandrill.jpg",
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/logos/volkswagen.png",
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/dishes/takoyaki.jpg",
+   "answer:arianagrande",
+   "answer:volkswagen",
+   "answer:takoyaki"
   ]
  },
  {
@@ -35,18 +57,11 @@
    "order:The Ming dynasty begins in China",
    "order:Pride and Prejudice is published",
    "order:The first text message is sent",
-   "order:China hands Hong Kong Island to Britain"
-  ]
- },
- {
-  "day": "2026-11-26",
-  "theme": "pictures",
-  "keys": [
-   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/people/ariana-grande.jpg",
-   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/animals/armadillo.jpg",
-   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/animals/mandrill.jpg",
-   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/logos/volkswagen.png",
-   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/dishes/takoyaki.jpg"
+   "order:China hands Hong Kong Island to Britain",
+   "answer:gatewayofindia",
+   "answer:macau",
+   "text:howmanydimplesdoesastandardgolfballhaveroughly",
+   "text:glassisaslowflowingliquidwhichiswhyoldwindowsarethickeratthebottom"
   ]
  },
  {
@@ -57,7 +72,10 @@
    "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/dishes/crme-brle.jpg",
    "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/logos/lays.png",
    "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/dishes/pierogi.jpg",
-   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/logos/opera.png"
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/logos/opera.png",
+   "answer:huntersinthesnow",
+   "answer:crèmebrûlée",
+   "answer:pierogi"
   ]
  },
  {
@@ -71,7 +89,11 @@
    "order:New Amsterdam is renamed New York",
    "order:The St Bartholomew's Day massacre",
    "order:The Great Schism splits the Church",
-   "order:Marco Polo sets off for China"
+   "order:Marco Polo sets off for China",
+   "answer:atomium",
+   "answer:liberia",
+   "text:whatisthehighestpossiblebreakinsnookerwithoutfouls",
+   "text:thesymbolagstandsforgold"
   ]
  },
  {
@@ -82,7 +104,12 @@
    "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/questions/en/998f0d35-6a4b-4ca3-911a-95cbfdc2a56e.png",
    "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/questions/en/49005158-fcc6-461a-b2fc-1875373d8710.png",
    "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/questions/en/cf0dde95-d9ed-40c7-b169-6aa0b3e95dbd.png",
-   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/questions/en/cf04cf26-ec02-462e-bfc8-0c144c1df63b.png"
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/questions/en/cf04cf26-ec02-462e-bfc8-0c144c1df63b.png",
+   "answer:sudan",
+   "answer:iraq",
+   "answer:tonga",
+   "answer:nigeria",
+   "answer:lebanon"
   ]
  },
  {
@@ -93,7 +120,28 @@
    "close:How many stairs are there to the top of the Eiffel Tower?",
    "skeptic:Honeybees can recognise human faces.",
    "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/questions/en/f66d76cb-c1b6-4690-90f6-1e6c9d27258d.png",
-   "skeptic:Marie Antoinette said \"Let them eat cake\"."
+   "skeptic:Marie Antoinette said \"Let them eat cake\".",
+   "answer:bedroominarles",
+   "text:howmanystairsaretheretothetopoftheeiffeltower",
+   "text:honeybeescanrecognisehumanfaces",
+   "answer:bhutan",
+   "text:marieantoinettesaidletthemeatcake"
+  ]
+ },
+ {
+  "day": "2026-12-04",
+  "theme": "debate",
+  "keys": [
+   "skeptic:A banana is a berry, but a strawberry isn't.",
+   "text:abananaisaberrybutastrawberryisnt",
+   "skeptic:A straw has only one hole.",
+   "text:astrawhasonlyonehole",
+   "skeptic:Bulls charge at the colour red.",
+   "text:bullschargeatthecolourred",
+   "skeptic:You can see the Great Wall of China from space with the naked eye.",
+   "text:youcanseethegreatwallofchinafromspacewiththenakedeye",
+   "skeptic:Humans have only five senses.",
+   "text:humanshaveonlyfivesenses"
   ]
  },
  {
@@ -104,7 +152,32 @@
    "close:How many bones are in an adult human hand, including the wrist?",
    "skeptic:Cows have four stomachs.",
    "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/questions/en/71e79bcd-eef1-44f3-b330-05ca8b3ae59c.png",
-   "skeptic:Pineapples grow on trees."
+   "skeptic:Pineapples grow on trees.",
+   "answer:timessquare",
+   "text:howmanybonesareinanadulthumanhandincludingthewrist",
+   "text:cowshavefourstomachs",
+   "answer:saudiarabia",
+   "text:pineapplesgrowontrees"
+  ]
+ },
+ {
+  "day": "2026-12-05",
+  "theme": "genius-mcq",
+  "keys": [
+   "mcq:What's the capital of Australia?",
+   "text:whatsthecapitalofaustralia",
+   "mcq:How many hearts does an octopus have?",
+   "text:howmanyheartsdoesanoctopushave",
+   "mcq:Which element has the symbol K?",
+   "text:whichelementhasthesymbolk",
+   "mcq:What's the largest desert in the world?",
+   "text:whatsthelargestdesertintheworld",
+   "mcq:Which country has the most pyramids?",
+   "text:whichcountryhasthemostpyramids",
+   "mcq:Which country has the most time zones?",
+   "text:whichcountryhasthemosttimezones",
+   "mcq:Which letter isn't in any US state name?",
+   "text:whichletterisntinanyusstatename"
   ]
  }
 ]
