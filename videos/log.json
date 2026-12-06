@@ -179,5 +179,41 @@
    "mcq:Which letter isn't in any US state name?",
    "text:whichletterisntinanyusstatename"
   ]
+ },
+ {
+  "day": "2026-12-06",
+  "theme": "genius-mcq",
+  "keys": [
+   "mcq:What's the smallest country in the world?",
+   "text:whatsthesmallestcountryintheworld",
+   "mcq:How many bones does a shark have?",
+   "text:howmanybonesdoesasharkhave",
+   "mcq:Where was the Rubik's Cube invented?",
+   "text:wherewastherubikscubeinvented",
+   "mcq:Which planet spins the fastest?",
+   "text:whichplanetspinsthefastest",
+   "mcq:After Mandarin, which language has the most native speakers?",
+   "text:aftermandarinwhichlanguagehasthemostnativespeakers",
+   "mcq:Which continent has no active volcanoes?",
+   "text:whichcontinenthasnoactivevolcanoes",
+   "mcq:Which country has the most islands?",
+   "text:whichcountryhasthemostislands"
+  ]
+ },
+ {
+  "day": "2026-12-06",
+  "theme": "v2-mix",
+  "keys": [
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/render/image/public/question-images/landmarks/st-basils.jpg?width=720&height=720&resize=contain&quality=70",
+   "answer:stbasilscathedral",
+   "close:How tall is the Statue of Liberty from her heel to the top of her head, in metres?",
+   "text:howtallisthestatueoflibertyfromherheeltothetopofherheadinmetres",
+   "mcq:Which river is the longest in Europe?",
+   "text:whichriveristhelongestineurope",
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/questions/en/93ae3474-bff6-481f-838b-3126619930f2.png",
+   "answer:qatar",
+   "skeptic:Rainbows can be seen at night.",
+   "text:rainbowscanbeseenatnight"
+  ]
  }
 ]
