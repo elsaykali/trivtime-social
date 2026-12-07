@@ -231,5 +231,25 @@
    "skeptic:Mount Fuji is an extinct volcano.",
    "text:mountfujiisanextinctvolcano"
   ]
+ },
+ {
+  "day": "2026-12-07",
+  "theme": "identity-usa",
+  "keys": [
+   "mcq:How many stripes are on the US flag?",
+   "text:howmanystripesareontheusflag",
+   "mcq:Who is on the $100 bill?",
+   "text:whoisonthe100bill",
+   "mcq:What's the smallest US state?",
+   "text:whatsthesmallestusstate",
+   "mcq:What's the capital of New York State?",
+   "text:whatsthecapitalofnewyorkstate",
+   "mcq:Which US state has the longest coastline?",
+   "text:whichusstatehasthelongestcoastline",
+   "mcq:How many US states border Canada?",
+   "text:howmanyusstatesbordercanada",
+   "mcq:Which state joined the US last?",
+   "text:whichstatejoinedtheuslast"
+  ]
  }
 ]
