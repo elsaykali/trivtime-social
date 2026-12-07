@@ -215,5 +215,21 @@
    "skeptic:Rainbows can be seen at night.",
    "text:rainbowscanbeseenatnight"
   ]
+ },
+ {
+  "day": "2026-12-07",
+  "theme": "v2-mix",
+  "keys": [
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/render/image/public/question-images/daily/landmarks/chichen-itza.jpg?width=720&height=720&resize=contain&quality=70",
+   "answer:chichenitza",
+   "close:How fast can a cheetah run at top speed, in km/h?",
+   "text:howfastcanacheetahrunattopspeedinkmh",
+   "mcq:Who is considered the founder of modern genetics?",
+   "text:whoisconsideredthefounderofmoderngenetics",
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/questions/en/24372497-ab72-46c9-add4-24ec74005094.png",
+   "answer:estonia",
+   "skeptic:Mount Fuji is an extinct volcano.",
+   "text:mountfujiisanextinctvolcano"
+  ]
  }
 ]
