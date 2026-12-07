@@ -251,5 +251,21 @@
    "mcq:Which state joined the US last?",
    "text:whichstatejoinedtheuslast"
   ]
+ },
+ {
+  "day": "2026-12-08",
+  "theme": "v2-ladder",
+  "keys": [
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/render/image/public/question-images/landmarks/golden-gate-bridge.jpg?width=720&height=720&resize=contain&quality=70",
+   "answer:goldengatebridge",
+   "skeptic:Sound can travel through space.",
+   "text:soundcantravelthroughspace",
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/questions/en/315de44a-5a8d-4156-a498-107387244d2d.png",
+   "answer:netherlands",
+   "mcq:What's the groove between your nose and upper lip called?",
+   "text:whatsthegroovebetweenyournoseandupperlipcalled",
+   "mcq:Who discovered radioactivity in uranium, in 1896?",
+   "text:whodiscoveredradioactivityinuraniumin1896"
+  ]
  }
 ]
