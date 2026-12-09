@@ -267,5 +267,25 @@
    "mcq:Who discovered radioactivity in uranium, in 1896?",
    "text:whodiscoveredradioactivityinuraniumin1896"
   ]
+ },
+ {
+  "day": "2026-12-09",
+  "theme": "identity-uk",
+  "keys": [
+   "mcq:How many countries make up the United Kingdom?",
+   "text:howmanycountriesmakeuptheunitedkingdom",
+   "mcq:What's the highest mountain in the UK?",
+   "text:whatsthehighestmountainintheuk",
+   "mcq:What is Scotland's national animal?",
+   "text:whatisscotlandsnationalanimal",
+   "mcq:What is Big Ben, strictly speaking?",
+   "text:whatisbigbenstrictlyspeaking",
+   "mcq:What did the Romans call London?",
+   "text:whatdidtheromanscalllondon",
+   "mcq:In which English county is Sherwood Forest?",
+   "text:inwhichenglishcountyissherwoodforest",
+   "mcq:Before 1971, how many pence were in a pound?",
+   "text:before1971howmanypencewereinapound"
+  ]
  }
 ]
