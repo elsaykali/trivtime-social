@@ -287,5 +287,25 @@
    "mcq:Before 1971, how many pence were in a pound?",
    "text:before1971howmanypencewereinapound"
   ]
+ },
+ {
+  "day": "2026-12-11",
+  "theme": "v2-genius7",
+  "keys": [
+   "mcq:How many bones are in the human ear's middle section?",
+   "text:howmanybonesareinthehumanearsmiddlesection",
+   "mcq:Which novel begins \"Call me Ishmael\"?",
+   "text:whichnovelbeginscallmeishmael",
+   "mcq:Which country invented milk chocolate?",
+   "text:whichcountryinventedmilkchocolate",
+   "mcq:Which gymnast scored the first perfect 10 at the Olympics, in 1976?",
+   "text:whichgymnastscoredthefirstperfect10attheolympicsin1976",
+   "mcq:What is the Venus de Milo made of?",
+   "text:whatisthevenusdemilomadeof",
+   "mcq:Which band's mascot is called Eddie?",
+   "text:whichbandsmascotiscallededdie",
+   "mcq:Which company was the world's first to issue public shares?",
+   "text:whichcompanywastheworldsfirsttoissuepublicshares"
+  ]
  }
 ]
