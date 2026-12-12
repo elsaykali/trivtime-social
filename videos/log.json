@@ -307,5 +307,25 @@
    "mcq:Which company was the world's first to issue public shares?",
    "text:whichcompanywastheworldsfirsttoissuepublicshares"
   ]
+ },
+ {
+  "day": "2026-12-12",
+  "theme": "identity-90s",
+  "keys": [
+   "mcq:Which girl group sang \"Wannabe\"?",
+   "text:whichgirlgroupsangwannabe",
+   "mcq:What's the coffee shop called in Friends?",
+   "text:whatsthecoffeeshopcalledinfriends",
+   "mcq:What was the first fully computer-animated feature film, in 1995?",
+   "text:whatwasthefirstfullycomputeranimatedfeaturefilmin1995",
+   "mcq:What's the name of the butler in The Fresh Prince of Bel-Air?",
+   "text:whatsthenameofthebutlerinthefreshprinceofbelair",
+   "mcq:What's Leonardo DiCaprio's character called in Titanic?",
+   "text:whatsleonardodicaprioscharactercalledintitanic",
+   "mcq:Which Nintendo console came out in 1996?",
+   "text:whichnintendoconsolecameoutin1996",
+   "mcq:In which year did the first Pokémon games come out in Japan?",
+   "text:inwhichyeardidthefirstpokémongamescomeoutinjapan"
+  ]
  }
 ]
