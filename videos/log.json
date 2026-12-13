@@ -327,5 +327,21 @@
    "mcq:In which year did the first Pokémon games come out in Japan?",
    "text:inwhichyeardidthefirstpokémongamescomeoutinjapan"
   ]
+ },
+ {
+  "day": "2026-12-13",
+  "theme": "debate",
+  "keys": [
+   "skeptic:Russia is bigger than Pluto.",
+   "text:russiaisbiggerthanpluto",
+   "skeptic:Owls can turn their heads all the way around, 360 degrees.",
+   "text:owlscanturntheirheadsallthewayaround360degrees",
+   "skeptic:A cat has more bones than a human.",
+   "text:acathasmorebonesthanahuman",
+   "skeptic:Walt Disney's body was frozen after his death.",
+   "text:waltdisneysbodywasfrozenafterhisdeath",
+   "skeptic:Gold medals at the Olympics are mostly made of silver.",
+   "text:goldmedalsattheolympicsaremostlymadeofsilver"
+  ]
  }
 ]
