@@ -343,5 +343,21 @@
    "skeptic:Gold medals at the Olympics are mostly made of silver.",
    "text:goldmedalsattheolympicsaremostlymadeofsilver"
   ]
+ },
+ {
+  "day": "2026-12-14",
+  "theme": "v2-mix",
+  "keys": [
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/people/selena-gomez.jpg",
+   "answer:selenagomez",
+   "close:How many players are on the field in a game of American football, both teams together?",
+   "text:howmanyplayersareonthefieldinagameofamericanfootballbothteamstogether",
+   "skeptic:Bamboo is a kind of tree.",
+   "text:bambooisakindoftree",
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/questions/en/b33a7d65-b63a-4621-9b27-5b7f57afac1a.png",
+   "answer:russia",
+   "skeptic:Coral polyps are animals.",
+   "text:coralpolypsareanimals"
+  ]
  }
 ]
