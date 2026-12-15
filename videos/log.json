@@ -359,5 +359,21 @@
    "skeptic:Coral polyps are animals.",
    "text:coralpolypsareanimals"
   ]
+ },
+ {
+  "day": "2026-12-15",
+  "theme": "v2-ladder",
+  "keys": [
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/landmarks/petronas-towers.jpg",
+   "answer:petronastowers",
+   "skeptic:Sound travels faster through air than through water.",
+   "text:soundtravelsfasterthroughairthanthroughwater",
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/questions/en/23152094-c86d-44b6-bf8f-47bebea84fce.png",
+   "answer:senegal",
+   "mcq:What is the most common metal in Earth's crust?",
+   "text:whatisthemostcommonmetalinearthscrust",
+   "mcq:Which film won the first Academy Award for Best Picture?",
+   "text:whichfilmwonthefirstacademyawardforbestpicture"
+  ]
  }
 ]
