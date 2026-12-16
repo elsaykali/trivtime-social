@@ -375,5 +375,31 @@
    "mcq:Which film won the first Academy Award for Best Picture?",
    "text:whichfilmwonthefirstacademyawardforbestpicture"
   ]
+ },
+ {
+  "day": "2026-12-16",
+  "theme": "style-a-most-wrong",
+  "keys": [
+   "mcq:Which animal has the highest blood pressure of any mammal?",
+   "text:whichanimalhasthehighestbloodpressureofanymammal",
+   "skeptic:Bananas are naturally radioactive.",
+   "text:bananasarenaturallyradioactive",
+   "mcq:What was the first item ever sold on eBay?",
+   "text:whatwasthefirstitemeversoldonebay"
+  ]
+ },
+ {
+  "day": "2026-12-17",
+  "theme": "style-c-cheeky",
+  "keys": [
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/landmarks/iguazu-falls.jpg",
+   "answer:iguazufalls",
+   "skeptic:Napoleon was defeated at the Battle of Austerlitz.",
+   "text:napoleonwasdefeatedatthebattleofausterlitz",
+   "mcq:What do you call a group of owls?",
+   "text:whatdoyoucallagroupofowls",
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/people/shakira.jpg",
+   "answer:shakira"
+  ]
  }
 ]
