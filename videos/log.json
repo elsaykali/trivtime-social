@@ -401,5 +401,17 @@
    "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/people/shakira.jpg",
    "answer:shakira"
   ]
+ },
+ {
+  "day": "2026-12-18",
+  "theme": "style-a-most-wrong",
+  "keys": [
+   "mcq:Who was the British monarch during World War II?",
+   "text:whowasthebritishmonarchduringworldwarii",
+   "skeptic:Strawberries have more vitamin C than oranges, weight for weight.",
+   "text:strawberrieshavemorevitamincthanorangesweightforweight",
+   "mcq:What is the chemical symbol for tungsten?",
+   "text:whatisthechemicalsymbolfortungsten"
+  ]
  }
 ]
