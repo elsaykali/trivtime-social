@@ -413,5 +413,19 @@
    "mcq:What is the chemical symbol for tungsten?",
    "text:whatisthechemicalsymbolfortungsten"
   ]
+ },
+ {
+  "day": "2026-12-19",
+  "theme": "style-c-cheeky",
+  "keys": [
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/people/cillian-murphy.jpg",
+   "answer:cillianmurphy",
+   "skeptic:Goldfish have a memory span of about three seconds.",
+   "text:goldfishhaveamemoryspanofaboutthreeseconds",
+   "mcq:In which sport would you perform a \"Fosbury flop\"?",
+   "text:inwhichsportwouldyouperformafosburyflop",
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/landmarks/empire-state-building.jpg",
+   "answer:empirestatebuilding"
+  ]
  }
 ]
