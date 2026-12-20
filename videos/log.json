@@ -427,5 +427,17 @@
    "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/landmarks/empire-state-building.jpg",
    "answer:empirestatebuilding"
   ]
+ },
+ {
+  "day": "2026-12-20",
+  "theme": "style-a-most-wrong",
+  "keys": [
+   "mcq:What was the capital of the Inca Empire?",
+   "text:whatwasthecapitaloftheincaempire",
+   "skeptic:Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid.",
+   "text:cleopatralivedcloserintimetothemoonlandingthantothebuildingofthegreatpyramid",
+   "mcq:Which spice comes from the same fruit as mace?",
+   "text:whichspicecomesfromthesamefruitasmace"
+  ]
  }
 ]
