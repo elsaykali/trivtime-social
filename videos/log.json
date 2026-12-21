@@ -439,5 +439,19 @@
    "mcq:Which spice comes from the same fruit as mace?",
    "text:whichspicecomesfromthesamefruitasmace"
   ]
+ },
+ {
+  "day": "2026-12-21",
+  "theme": "style-c-cheeky",
+  "keys": [
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/people/jennifer-lawrence.jpg",
+   "answer:jenniferlawrence",
+   "skeptic:Elephants are afraid of mice.",
+   "text:elephantsareafraidofmice",
+   "mcq:Which programming language shares its name with an Indonesian island?",
+   "text:whichprogramminglanguagesharesitsnamewithanindonesianisland",
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/landmarks/buckingham-palace.jpg",
+   "answer:buckinghampalace"
+  ]
  }
 ]
