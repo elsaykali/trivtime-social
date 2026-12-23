@@ -465,5 +465,19 @@
    "mcq:What was Freddie Mercury's real first name?",
    "text:whatwasfreddiemercurysrealfirstname"
   ]
+ },
+ {
+  "day": "2026-12-23",
+  "theme": "style-c-cheeky",
+  "keys": [
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/cities/dubrovnik.jpg",
+   "answer:dubrovnik",
+   "skeptic:Penguins have knees.",
+   "text:penguinshaveknees",
+   "mcq:Which mammal is the only one capable of true flight?",
+   "text:whichmammalistheonlyonecapableoftrueflight",
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/animals/tapir.jpg",
+   "answer:tapir"
+  ]
  }
 ]
