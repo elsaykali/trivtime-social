@@ -479,5 +479,17 @@
    "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/animals/tapir.jpg",
    "answer:tapir"
   ]
+ },
+ {
+  "day": "2026-12-24",
+  "theme": "style-a-most-wrong",
+  "keys": [
+   "mcq:Which golfer has won the most major championships?",
+   "text:whichgolferhaswonthemostmajorchampionships",
+   "skeptic:The Mississippi is the longest river in the United States.",
+   "text:themississippiisthelongestriverintheunitedstates",
+   "mcq:Pilsner beer is named after a city in which country?",
+   "text:pilsnerbeerisnamedafteracityinwhichcountry"
+  ]
  }
 ]
