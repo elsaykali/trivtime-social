@@ -491,5 +491,19 @@
    "mcq:Pilsner beer is named after a city in which country?",
    "text:pilsnerbeerisnamedafteracityinwhichcountry"
   ]
+ },
+ {
+  "day": "2026-12-25",
+  "theme": "style-c-cheeky",
+  "keys": [
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/landmarks/twelve-apostles.jpg",
+   "answer:twelveapostles",
+   "skeptic:Octopuses have blue blood.",
+   "text:octopuseshaveblueblood",
+   "mcq:Which pasta's name means 'little ears'?",
+   "text:whichpastasnamemeanslittleears",
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/dishes/cornish-pasty.jpg",
+   "answer:cornishpasty"
+  ]
  }
 ]
