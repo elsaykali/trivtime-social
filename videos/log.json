@@ -505,5 +505,17 @@
    "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/dishes/cornish-pasty.jpg",
    "answer:cornishpasty"
   ]
+ },
+ {
+  "day": "2026-12-26",
+  "theme": "style-a-most-wrong",
+  "keys": [
+   "mcq:What is the driest non-polar desert in the world?",
+   "text:whatisthedriestnonpolardesertintheworld",
+   "skeptic:Albert Einstein won the Nobel Prize for his theory of relativity.",
+   "text:alberteinsteinwonthenobelprizeforhistheoryofrelativity",
+   "mcq:Which country is home to the Moai statues of Easter Island?",
+   "text:whichcountryishometothemoaistatuesofeasterisland"
+  ]
  }
 ]
