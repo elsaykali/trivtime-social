@@ -517,5 +517,19 @@
    "mcq:Which country is home to the Moai statues of Easter Island?",
    "text:whichcountryishometothemoaistatuesofeasterisland"
   ]
+ },
+ {
+  "day": "2026-12-27",
+  "theme": "style-c-cheeky",
+  "keys": [
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/cities/hong-kong.jpg",
+   "answer:hongkong",
+   "skeptic:Goldfish can lose their colour if kept away from light.",
+   "text:goldfishcanlosetheircolourifkeptawayfromlight",
+   "mcq:What is the name of Odin's eight-legged horse?",
+   "text:whatisthenameofodinseightleggedhorse",
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/dishes/ramen.jpg",
+   "answer:ramen"
+  ]
  }
 ]
