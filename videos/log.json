@@ -531,5 +531,17 @@
    "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/dishes/ramen.jpg",
    "answer:ramen"
   ]
+ },
+ {
+  "day": "2026-12-28",
+  "theme": "style-a-most-wrong",
+  "keys": [
+   "mcq:Which 1990s chess match saw a computer beat Garry Kasparov?",
+   "text:which1990schessmatchsawacomputerbeatgarrykasparov",
+   "skeptic:The Great Wall of China was built by a single dynasty.",
+   "text:thegreatwallofchinawasbuiltbyasingledynasty",
+   "mcq:Which era in Japanese history followed the end of the Tokugawa Shogunate?",
+   "text:whicherainjapanesehistoryfollowedtheendofthetokugawashogunate"
+  ]
  }
 ]
