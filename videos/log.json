@@ -543,5 +543,19 @@
    "mcq:Which era in Japanese history followed the end of the Tokugawa Shogunate?",
    "text:whicherainjapanesehistoryfollowedtheendofthetokugawashogunate"
   ]
+ },
+ {
+  "day": "2026-12-29",
+  "theme": "style-c-cheeky",
+  "keys": [
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/instruments/mandolin.jpg",
+   "answer:mandolin",
+   "skeptic:The Eiffel Tower can grow about 15 cm taller in summer.",
+   "text:theeiffeltowercangrowabout15cmtallerinsummer",
+   "mcq:What is the name of the spacecraft in the original Alien film?",
+   "text:whatisthenameofthespacecraftintheoriginalalienfilm",
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/logos/levis.png",
+   "answer:levis"
+  ]
  }
 ]
