@@ -557,5 +557,19 @@
    "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/logos/levis.png",
    "answer:levis"
   ]
+ },
+ {
+  "day": "2026-12-30",
+  "theme": "style-c-cheeky",
+  "keys": [
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/people/dwayne-johnson.jpg",
+   "answer:dwaynejohnson",
+   "skeptic:Lake Superior is the largest freshwater lake by area.",
+   "text:lakesuperioristhelargestfreshwaterlakebyarea",
+   "mcq:Which show is set in the fictional Sterling Cooper advertising agency?",
+   "text:whichshowissetinthefictionalsterlingcooperadvertisingagency",
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/animals/kiwi.jpg",
+   "answer:kiwi"
+  ]
  }
 ]
