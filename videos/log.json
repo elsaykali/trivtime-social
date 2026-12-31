@@ -571,5 +571,17 @@
    "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/animals/kiwi.jpg",
    "answer:kiwi"
   ]
+ },
+ {
+  "day": "2026-12-31",
+  "theme": "style-a-most-wrong",
+  "keys": [
+   "mcq:What scale rates tornadoes in the United States?",
+   "text:whatscaleratestornadoesintheunitedstates",
+   "skeptic:Rabbits' natural favourite food is carrots.",
+   "text:rabbitsnaturalfavouritefoodiscarrots",
+   "mcq:Which festival takes place every year at Worthy Farm in England?",
+   "text:whichfestivaltakesplaceeveryyearatworthyfarminengland"
+  ]
  }
 ]
