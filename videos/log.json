@@ -583,5 +583,19 @@
    "mcq:Which festival takes place every year at Worthy Farm in England?",
    "text:whichfestivaltakesplaceeveryyearatworthyfarminengland"
   ]
+ },
+ {
+  "day": "2027-01-01",
+  "theme": "style-c-cheeky",
+  "keys": [
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/cities/vancouver.jpg",
+   "answer:vancouver",
+   "skeptic:Chess pieces were once called 'men'.",
+   "text:chesspieceswereoncecalledmen",
+   "mcq:What was the name of the Soviet space dog who orbited Earth in 1957?",
+   "text:whatwasthenameofthesovietspacedogwhoorbitedearthin1957",
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/animals/galpagos-tortoise.jpg",
+   "answer:galápagostortoise"
+  ]
  }
 ]
