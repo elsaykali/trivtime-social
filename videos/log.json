@@ -597,5 +597,19 @@
    "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/animals/galpagos-tortoise.jpg",
    "answer:galápagostortoise"
   ]
+ },
+ {
+  "day": "2027-01-02",
+  "theme": "style-c-cheeky",
+  "keys": [
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/landmarks/statue-of-liberty.jpg",
+   "answer:statueofliberty",
+   "skeptic:Pepsi was first called Brad's Drink.",
+   "text:pepsiwasfirstcalledbradsdrink",
+   "mcq:What does JPEG stand for?",
+   "text:whatdoesjpegstandfor",
+   "picture:https://cadmelavjjqvfdprvngo.supabase.co/storage/v1/object/public/question-images/daily/animals/humpback-whale.jpg",
+   "answer:humpbackwhale"
+  ]
  }
 ]
